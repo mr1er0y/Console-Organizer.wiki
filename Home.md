@@ -1,5 +1,5 @@
 # Console Organizer 
-Console-Organizer - это студенческий проект студентов 3 курса в качестве домашнего задания по курсу ["Промышленное программирование на языке Java"](https://github.com/nvamelichev/hse-java-spring-2022)
+Console Organizer - это студенческий проект студентов 3 курса, выполняющийся в качестве домашнего задания по курсу ["Промышленное программирование на языке Java"](https://github.com/nvamelichev/hse-java-spring-2022)
 
 ## Документация
 * [Product Vision](https://github.com/mr1er0y/Console-Organizer/wiki/Product-Vision)
