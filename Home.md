@@ -1,5 +1,15 @@
-Welcome to the Console-Organizer wiki!
+# Console Organizer 
+Console-Organizer - это студенческий проект студентов 3 курса в качестве домашнего задания по курсу ["Промышленное программирование на языке Java"](https://github.com/nvamelichev/hse-java-spring-2022)
 
-[Product Vision](https://github.com/mr1er0y/Console-Organizer/wiki/Product-Vision)
+## Документация
+* [Product Vision](https://github.com/mr1er0y/Console-Organizer/wiki/Product-Vision)
+* [User Stories](https://github.com/mr1er0y/Console-Organizer/wiki/User-Stories)
 
-[User Stories](https://github.com/mr1er0y/Console-Organizer/wiki/User-Stories)
+## Участники
+| Фамилия имя   | Telegram                               |
+|---------------|----------------------------------------|
+|Сальков Леонид | [@Mr_Leroy](https://t.me/Mr_Leroy)     |
+|Крапивина Мария| [@itoyaaa](https://t.me/itoyaaa)       |
+|Конюх Александр| [@snorIax](https://t.me/snorIax)       |
+|Новиков Георгий| [@gosha22397](https://t.me/gosha22397) |
+
