@@ -37,4 +37,4 @@ _Взаимодействует:_ Manager_Tasks
 
 
 # UML
-![image](https://user-images.githubusercontent.com/42205153/160481585-6b4faa5e-de3c-4e18-8d08-643975b79f92.png)
+![image](https://user-images.githubusercontent.com/42205153/160481639-f8e38d81-4c88-4f66-b487-bcfc087a2019.png)
