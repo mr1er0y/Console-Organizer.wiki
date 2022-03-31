@@ -4,6 +4,7 @@ Console Organizer - это студенческий проект студент�
 ## Документация
 * [Product Vision](https://github.com/mr1er0y/Console-Organizer/wiki/Product-Vision)
 * [User Stories](https://github.com/mr1er0y/Console-Organizer/wiki/User-Stories)
+* [CRC cards](https://github.com/mr1er0y/Console-Organizer/wiki/CRC-cards)
 
 ## Участники
 | Фамилия имя   | Telegram                               |
