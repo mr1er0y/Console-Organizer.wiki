@@ -37,4 +37,4 @@ _Взаимодействует:_ Tasks
 
 
 # UML
-![image](https://user-images.githubusercontent.com/42205153/160481639-f8e38d81-4c88-4f66-b487-bcfc087a2019.png)
+![image](https://user-images.githubusercontent.com/42205153/161150038-dbd60073-5d99-427c-9311-a37d5003ba35.png)
