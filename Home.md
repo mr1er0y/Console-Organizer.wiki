@@ -13,5 +13,5 @@ Console Organizer - это студенческий проект студент�
 |Крапивина Мария| [@itoyaaa](https://t.me/itoyaaa)       |
 |Конюх Александр| [@snorIax](https://t.me/snorIax)       |
 |Новиков Георгий| [@gosha22397](https://t.me/gosha22397) |
-|Макаров Георгии| [@makarof77](https://t.me/makarof77)   |
+|Макаров Георгий| [@makarof77](https://t.me/makarof77)   |
 
